@@ -1,4 +1,5 @@
 streamlit
 ultralytics
 opencv-python-headless
-pandaslap
+pandas
+scipy
